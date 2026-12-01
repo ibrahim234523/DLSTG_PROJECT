@@ -1,0 +1,56 @@
+[
+  {
+    "file": "cams_eac4_2023.grib",
+    "sizes": {
+      "time": 2920,
+      "latitude": 42,
+      "longitude": 50
+    },
+    "latitude_step": 0.75,
+    "longitude_step": 0.75,
+    "native_hours": 3.0,
+    "first": "2023-01-01T00:00:00.000000000",
+    "last": "2023-12-31T21:00:00.000000000",
+    "units": {
+      "pm2p5": "kg m**-3",
+      "pm10": "kg m**-3",
+      "aod550": "~"
+    }
+  },
+  {
+    "file": "cams_eac4_2024.grib",
+    "sizes": {
+      "time": 2928,
+      "latitude": 42,
+      "longitude": 50
+    },
+    "latitude_step": 0.75,
+    "longitude_step": 0.75,
+    "native_hours": 3.0,
+    "first": "2024-01-01T00:00:00.000000000",
+    "last": "2024-12-31T21:00:00.000000000",
+    "units": {
+      "pm2p5": "kg m**-3",
+      "pm10": "kg m**-3",
+      "aod550": "~"
+    }
+  },
+  {
+    "file": "cams_eac4_2025.grib",
+    "sizes": {
+      "time": 2920,
+      "latitude": 42,
+      "longitude": 50
+    },
+    "latitude_step": 0.75,
+    "longitude_step": 0.75,
+    "native_hours": 3.0,
+    "first": "2025-01-01T00:00:00.000000000",
+    "last": "2025-12-31T21:00:00.000000000",
+    "units": {
+      "pm2p5": "kg m**-3",
+      "pm10": "kg m**-3",
+      "aod550": "~"
+    }
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "file": "Low-Cost-Sensors-AQ_PAQI_PM25_20161007_thru_20260331.ict",
+    "bytes": 181909140,
+    "sha256": "892dc29a5d38af1e9f7a89996592faad0b2d93cb66bf3ebf72406d748819fe13"
+  },
+  {
+    "file": "New Text Document.py",
+    "bytes": 1682,
+    "sha256": "615e2c62e882ba19c91d5c98e3b0a14cc8093f8b8151ffaf73c9dc766cba0246"
+  },
+  {
+    "file": "cams_eac4_2023.grib",
+    "bytes": 56134080,
+    "sha256": "024c726a3893d68db7f1482cff38cee662822614b50af49ca8035b1bc43d6fd4"
+  },
+  {
+    "file": "cams_eac4_2024.grib",
+    "bytes": 56287872,
+    "sha256": "13b1afdf66dcc0e3e6d4cb36feda3d5e1fec91edaec171974cd3e81d49cb05c4"
+  },
+  {
+    "file": "cams_eac4_2025.grib",
+    "bytes": 56134080,
+    "sha256": "9d348feb0919f6c546a20a226b25686b7f4e3d04e36d5c1cc4ccfbd45545e267"
+  },
+  {
+    "file": "dataset_audit.md",
+    "bytes": 17730,
+    "sha256": "b2db83cd7107b9f12f366ce0e7c8e9603a1d4bace265380b1d8780be3231d2f4"
+  },
+  {
+    "file": "download_cams_pm25.py",
+    "bytes": 1111,
+    "sha256": "e52403bffad275e0db9504d0d6d55394f699a46781036ef8f39b04f960046f12"
+  },
+  {
+    "file": "download_era5_extra.py",
+    "bytes": 1217,
+    "sha256": "ade9d9dee9a8253ffe2036fd37675eb1458c88714f09626617f038938008fae1"
+  },
+  {
+    "file": "download_era5_wind.py",
+    "bytes": 1158,
+    "sha256": "3bfa7b8f7e7d0cd8b99a26ab50681e49ce0a80e9550a63de62e2a865aa394652"
+  },
+  {
+    "file": "download_openaq_s3.py",
+    "bytes": 2704,
+    "sha256": "c4d525b93cbfa1314e76ee76fa1626f2d6fb8a2595dd626099d9add8ecf2baaa"
+  },
+  {
+    "file": "era5_station_extra.parquet",
+    "bytes": 616717276,
+    "sha256": "8dd054e6e6b3174eb89ed39bc2838fe18de9f78aea9bb35086df1c5e4aef8142"
+  },
+  {
+    "file": "era5_station_winds.parquet",
+    "bytes": 592301999,
+    "sha256": "da4b2db9552ad32899d62a777e7a766cfd22e240d38a2656fa6a445c783da1ba"
+  },
+  {
+    "file": "extract_era5_extra.py",
+    "bytes": 3986,
+    "sha256": "69781c3b59985c69479f595bdf63595fb6436a5fecc5510dc7ddaf4b1543e363"
+  },
+  {
+    "file": "extract_era5_stations.py",
+    "bytes": 2347,
+    "sha256": "a9daa1d3918208881dad77988d30ac07f1b33047d081a70227651a4b9107118f"
+  },
+  {
+    "file": "get_openaq_stations.py",
+    "bytes": 2545,
+    "sha256": "b3f3087e3e23bacba3968e312f1e70e5655c0ef897a008a3d51f39163ec5a2be"
+  },
+  {
+    "file": "openaq_done_locations.txt",
+    "bytes": 9210,
+    "sha256": "1869f2e359c3d073a713b7031e496a348d418e9963f0dbf9a21eacf2157366fd"
+  },
+  {
+    "file": "openaq_in_pk_2023_2026.csv.gz",
+    "bytes": 1669698839,
+    "sha256": "b8571c3c840adf009e0d065642c8c436082f4a3b12e679a9906180bc1ec121b5"
+  },
+  {
+    "file": "openaq_in_pk_stations.csv",
+    "bytes": 165445,
+    "sha256": "3b59eea7f54d30f00bded48796f727810fa182f160820711a3249c6b578d4c3d"
+  },
+  {
+    "file": "paqi_2023_2026.csv",
+    "bytes": 77769867,
+    "sha256": "83bf3746d3acc89d5ae58521473620c36c0c97e6609a1fff19c9b855057c4ce3"
+  },
+  {
+    "file": "paqi_all_data.csv",
+    "bytes": 87659286,
+    "sha256": "cb764e4c6390b2c671feefdc7ff4f9ef00f41aac46f81d4dc586f38133b257af"
+  },
+  {
+    "file": "trim_openaq_2023.py",
+    "bytes": 856,
+    "sha256": "da9dc0ad4cc38e25e36784432530bafb0126b15307c57450d93baa294b31277a"
+  },
+  {
+    "file": "viirs-snpp_2023_India.csv",
+    "bytes": 45363702,
+    "sha256": "ae665975f00b08e4c3f88b8057385f6c499c94283c13357ca607cdd54b89e2e1"
+  },
+  {
+    "file": "viirs-snpp_2023_Pakistan.csv",
+    "bytes": 4104596,
+    "sha256": "e1cc95cff4692a1555228d63ee0e35a7fcd9826b81c9bb40189ca5e17b3c9655"
+  },
+  {
+    "file": "viirs-snpp_2024_India.csv",
+    "bytes": 43219694,
+    "sha256": "561c85c5eb63441bae042d6be8b79fd1052be154e3445f355ac5e1fb0451b48f"
+  },
+  {
+    "file": "viirs-snpp_2024_Pakistan.csv",
+    "bytes": 5205198,
+    "sha256": "598d2dcf9181fcd034a634ddf50945a238c352aac1f7473f36af29616b1a73f3"
+  },
+  {
+    "file": "viirs-snpp_2025_India.csv",
+    "bytes": 50570367,
+    "sha256": "d2d173f93ea906f03e2c1ad29560d57160460698ede5e40fe04d9861f00ea6a4"
+  },
+  {
+    "file": "viirs-snpp_2025_Pakistan.csv",
+    "bytes": 5448650,
+    "sha256": "8b2ec9cef4ebb29fc7c1860fa7ea6e0a6375a13b59e6e4c89e566b32e963af06"
+  }
+]

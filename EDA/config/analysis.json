@@ -1,0 +1,36 @@
+{
+  "region": {
+    "latitude": [
+      27.5,
+      34
+    ],
+    "longitude": [
+      69,
+      78
+    ]
+  },
+  "pm25_unit": "µg/m³",
+  "quarantine_range": [
+    0,
+    10000
+  ],
+  "sensitivity_upper": [
+    1000,
+    2000,
+    10000
+  ],
+  "daily_hours": [
+    12,
+    18,
+    24
+  ],
+  "forecast_horizons": [
+    24,
+    48,
+    72
+  ],
+  "history_hours": 24,
+  "seed": 42,
+  "raw_dir": "data/raw",
+  "archive_glob": "~/Downloads/aq_datasets*.zip"
+}

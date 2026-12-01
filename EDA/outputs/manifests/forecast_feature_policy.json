@@ -1,0 +1,9 @@
+{
+  "pollution_history": "Requires reporting-latency assumption; absent observations stay missing",
+  "ERA5": "Retrospective reanalysis; future fields excluded from realistic forecasts",
+  "CAMS_EAC4": "Retrospective reanalysis; not an operational forecast and not ground truth",
+  "FIRMS": "Use preceding detections only; no supplied publication-latency metadata",
+  "calendar": "Known at origin",
+  "spike_thresholds": "Full-record EDA percentiles must be replaced by training-only thresholds",
+  "geography": "Coordinate registry; explicit city locality labels only; no administrative boundary validation"
+}

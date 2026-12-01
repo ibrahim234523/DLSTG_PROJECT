@@ -1,0 +1,11 @@
+{
+  "canonical_station_hours": 3371439,
+  "unique_station_hours": 3371439,
+  "integrated_rows": 3371439,
+  "minimum_pm25": 0.0,
+  "maximum_pm25": 9999.9,
+  "invalid_time": 0,
+  "no_imputation": true,
+  "models_trained": false,
+  "quality_guard": "exploratory 0\u201310000; raw and review records retained"
+}

@@ -1,0 +1,5 @@
+country,is_monitor,inventory_stations
+IN,False,139
+IN,True,643
+PK,False,503
+PK,True,5
