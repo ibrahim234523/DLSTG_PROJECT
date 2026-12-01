@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "source_workspace": "DL STG EDA",
+  "branch": "codex/add-air-quality-eda",
+  "checks": {
+    "source_syntax": "passed",
+    "executed_notebooks_without_stored_errors": 7,
+    "original_artifacts_compared_before_portability_edits": 187,
+    "archive_resolution_default_absolute_relative_and_missing_inputs": "passed",
+    "prepare_with_supplied_archives": "passed (Python 3.14.7)",
+    "source_checks_and_full_extracted_input_hashes": "passed; results agree with source workspace",
+    "report_regeneration": "passed; findings agree with source workspace",
+    "symlinks": "passed",
+    "ignore_rules_and_staged_file_sizes": "passed",
+    "credential_pattern_scan": "passed",
+    "fresh_dependency_install": "passed; Python 3.14.7, 70 packages from portable pins using cached packages/local wheels",
+    "fresh_dependency_consistency": "passed; all 70 packages compatible",
+    "fresh_imports_and_real_jupyter_kernel": "passed",
+    "fresh_parquet_read": "passed; 3371439 station-hours",
+    "fresh_prepare_source_checks_and_report": "passed; Python 3.14.7; regenerated artifacts agree with originals",
+    "git_whitespace_check": "passed"
+  },
+  "full_analysis_rerun": false,
+  "notes": [
+    "Executed notebooks and analysis outputs originate from the original source run.",
+    "Only portability, documentation, and generated-text whitespace edits are included; analysis logic is preserved."
+  ]
+}

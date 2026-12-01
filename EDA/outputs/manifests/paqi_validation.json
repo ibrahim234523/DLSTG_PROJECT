@@ -1,0 +1,12 @@
+{
+  "original_time_rows": 79645,
+  "valid_cells": 1346529,
+  "csv_rows": 1346529,
+  "unmatched": 0,
+  "different": 0,
+  "flags": {
+    "-9999": 15378781,
+    "-7777": 0,
+    "-8888": 0
+  }
+}

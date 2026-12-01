@@ -1,0 +1,22 @@
+country,provider,metadata_stations,measured_pm25_stations,pm25_rows
+PK,StateAir Lahore,1,1,17405
+PK,Hawanama,224,224,764122
+IN,data.gov.in,2,0,0
+IN,StateAir NewDelhi,1,0,0
+IN,StateAir Hyderabad,1,0,0
+IN,Spartan,1,0,0
+IN,CPCB,576,540,22003115
+IN,AirNow,4,4,106224
+IN,AirGradient,64,59,225573
+IN,Clarity,1,1,43808
+IN,Clean Air Catalyst,3,3,28870
+IN,,48,48,813386
+PK,AirNow,3,3,59828
+PK,StateAir Islamabad,1,1,13147
+PK,Clarity,2,2,66776
+PK,AirGradient,277,264,1434885
+IN,StateAir Kolkata,2,1,18800
+IN,caaqm,76,0,0
+IN,SPARTAN Network,1,0,0
+IN,HabitatMap,1,0,0
+IN,StateAir Chennai,1,0,0

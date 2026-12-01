@@ -1,0 +1,35 @@
+{
+  "completed_utc": "2026-12-01T08:11:18.466582+00:00",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "platform": "macOS-15.6-arm64-arm-64bit-Mach-O",
+  "source_sha256": {
+    "src/aq_eda/run.py": "4fedc03bd6d9fafe4e7d57cdbbba25402e42a8edb227bc4dd80c8e069c7973a8",
+    "src/aq_eda/extract_cams.py": "4c8097066f45bde203d2cc4b1fac18812b66fd9e76b10a6715b37e4cb19ed01d",
+    "src/aq_eda/forecast_groups.py": "6521c21627644f006f22fdbb85628deaceeb9428f49d6c09a00d3a8f3319647c",
+    "src/aq_eda/extended.py": "9c28be2ff3f1fdc91a7295920555d21ff86e12de69d19e6ba82c0b29d9523e7c",
+    "src/aq_eda/grid_checks.py": "14312e216bdfeb8477e63df03612606122b928dbe3aa121159c6e453b2d45a7a",
+    "src/aq_eda/profile_openaq.py": "266e1e9a2b7b32f0b63406088a4714a53bd9745a91c797ddbf09780ca4adc2de",
+    "src/aq_eda/integrated_analysis.py": "547e7acecfbc3a52ac74b3a55dffd0687bf1aa130a21a30cb3e1676d958aaf9a",
+    "src/aq_eda/coverage.py": "2f9dbefd4062bac2d7c59d907b36f8ae792c09a592b2b7d16d4f237e9738ad43",
+    "src/aq_eda/study_options.py": "c7c9d9980a8f8d90ca31dabace3ff1a0cc6e4737e11d57e387fd18d848354925",
+    "src/aq_eda/source_checks.py": "a01045a749881a1fca7e5d9233c39b0c4e84a6fef80c0ac08475cc3568234a78",
+    "src/aq_eda/profile_stream.py": "f214b8bb635109f97ea42e2b13810c8d4abd94a4d64681cecb94aa337baecd6e",
+    "src/aq_eda/report.py": "5fbeaf826562aad12ec299925943a484b58c8e2d0ce7d0ec1a43c928b711222d",
+    "src/aq_eda/prepare.py": "16401531d06bfda412d22be424a10baf31227f4b87b1fb1f7b76ac4eb16d485a",
+    "src/aq_eda/tail_review.py": "2f3ce9f24850473bff7f89855f4d2aa5b67be4d38c6458b4f763579510f7e8b5",
+    "requirements.txt": "eebcff407ccc27dc69ed7d62a0dcb6c22d2ec285eef48805b3c0a77b3e3251f9",
+    "config/analysis.json": "5060a5da4c868602b97f964104e3d86dec3b9f4b66934136c0d1e916ede5ae5e"
+  },
+  "notebooks": 7,
+  "figures": 17,
+  "csv_tables": 59,
+  "status": "executed_and_reviewed",
+  "scope": "EDA only; no model training",
+  "limitations": [
+    "Residual instrument validity of high retained tails",
+    "2026 FIRMS and CAMS unavailable",
+    "Precipitation accumulation semantics unverified",
+    "Reporting latency unavailable",
+    "City labels limited to explicit locality metadata"
+  ]
+}

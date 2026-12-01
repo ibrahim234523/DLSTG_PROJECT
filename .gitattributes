@@ -1,0 +1,5 @@
+# Keep generated analysis artifacts collapsed by default in GitHub reviews.
+EDA/outputs/** linguist-generated=true
+EDA/reports/*.html linguist-generated=true
+# Retain the supplied handoff as archival context rather than project source.
+EDA/Air_Quality_EDA_Local_Handoff/** linguist-vendored=true
