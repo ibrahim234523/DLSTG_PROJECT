@@ -1,0 +1,94 @@
+<!doctype html><meta charset="utf-8"><title>Air quality EDA checkpoint 1</title><style>body{max-width:1100px;margin:40px auto;font:16px system-ui;color:#163047;padding:20px}pre{white-space:pre-wrap;background:#f2f6f8;padding:20px;overflow:auto}.prose{font:17px/1.6 system-ui;background:white}img{width:100%}figure{margin:40px 0}</style><pre class="prose"># Punjab–Delhi air quality: data coverage and first findings
+
+Executed checkpoint 1. This notebook analyses the complete accessible PAQI CSV, the OpenAQ station inventory, and all six FIRMS annual country files. OpenAQ measurements, ERA5 weather and CAMS integration are pending. It does not claim to be the completed project EDA.
+
+We first establish what observations exist, distinguish inventory from measured coverage, and examine pollution and fire patterns separately. Source audit counts are not substituted for computed results. The working regional box (27.5–34°N, 69–78°E) is an exploratory selection including Delhi, not an administrative or validated airshed boundary.
+</pre><pre>OpenAQ inventory rows: 1290
+PAQI rows: 1219053 sites: 210 period: 2023-01-01 00:00:00+00:00 2026-03-31 23:00:00+00:00
+</pre><pre class="prose">## 1. What does the station inventory cover?
+
+OpenAQ metadata includes stations that may have stopped reporting before the study period. Counts below are inventory counts, not counts of usable PM2.5 stations. Metadata does not establish PM2.5 availability or hourly completeness.
+</pre><pre>country  is_monitor  inventory_stations
+     IN       False                 139
+     IN        True                 643
+     PK       False                 503
+     PK        True                   5
+Regional inventory: country  regional
+IN       False       583
+         True        199
+PK       False       114
+         True        394
+Missing locality fraction: 0.993798449612403
+</pre><pre class="prose">## 2. How complete and consistent are PAQI observations?
+
+The CSV conversion removed source missing-value sentinels. No null values therefore does not mean complete hourly coverage. We calculate both coverage within each site&#x27;s observed lifespan and coverage against the common dataset window. Quality flags describe observations; no extreme values are automatically deleted.
+</pre><pre>{
+  &quot;rows&quot;: 1219053,
+  &quot;sites&quot;: 210,
+  &quot;duplicate_site_times&quot;: 0,
+  &quot;null_pm25&quot;: 0,
+  &quot;negative_pm25&quot;: 0,
+  &quot;zero_pm25&quot;: 798,
+  &quot;over_1000_pm25&quot;: 48,
+  &quot;invalid_coordinates&quot;: 0
+}
+Gaps over 24 hours: 2542
+               rows  lifespan_completeness  common_window_completeness
+count    210.000000             210.000000                  210.000000
+mean    5805.014286               0.584249                    0.203942
+std     6078.576130               0.276649                    0.213553
+min       28.000000               0.030943                    0.000984
+25%     1440.250000               0.353458                    0.050599
+50%     2470.500000               0.551817                    0.086794
+75%     9970.750000               0.887283                    0.350293
+max    27217.000000               0.973756                    0.956190
+</pre><pre class="prose">## 3. What pollution patterns can we describe?
+
+The following distributions retain extreme readings. Regional time summaries first calculate a daily mean per station, then give each reporting station equal weight. This is an available-network description: changing station participation can affect trends. 2026 is partial and must not be compared as a complete year. A fixed-panel trend analysis and source quality reconciliation are still required.
+</pre><pre>       count  median       mean     max
+year
+2023   86854    55.4  88.033547   968.0
+2024  274597    54.0  86.893972  1220.0
+2025  700722    46.0  70.970625   920.9
+2026  156880    66.2  83.257408   814.0
+PM2.5 quantiles: 0.00       0.00
+0.01       4.00
+0.25      26.89
+0.50      51.00
+0.75     101.00
+0.95     234.00
+0.99     361.10
+1.00    1220.00
+</pre><pre class="prose">## 4. What fire observations are available?
+
+FIRMS rows are satellite detection pixels, not unique fires, burned area, confirmed crop-burning events or emissions. We inspect all types before separately summarizing presumed vegetation fires. Zero detections is not evidence of zero burning. These plots do not establish a causal link with PM2.5.
+</pre><pre>Fire detections: 1967087 period: 2023-01-01 07:45:00+00:00 2025-12-31 21:32:00+00:00
+ country  type confidence  detections
+   India     0          h       45041
+   India     0          l      305771
+   India     0          n     1207054
+   India     1          h           1
+   India     1          n          32
+   India     2          h         456
+   India     2          l        8729
+   India     2          n      208089
+   India     3          h         112
+   India     3          l          91
+   India     3          n        3045
+Pakistan     0          h        4957
+Pakistan     0          l       24675
+Pakistan     0          n      149940
+Pakistan     2          h           9
+Pakistan     2          l         101
+Pakistan     2          n        8940
+Pakistan     3          h          21
+Pakistan     3          n          23
+Regional presumed vegetation detections: 320652
+</pre><pre class="prose">## 5. Interpretation and remaining work
+
+This checkpoint establishes inventory coverage, PAQI completeness and descriptive pollution patterns, and the available FIRMS detections. It does not yet establish a usable cross-border station panel, duplicated PAQI/OpenAQ readings, weather relationships, wind-dependent graph structure, CAMS agreement or forecast feasibility.
+
+Next: acquire OpenAQ measurements and ERA5 station tables; reconcile sensors and units; deduplicate overlapping networks; establish the common region and period; validate station-weather joins; examine station-pair relationships and wind regimes; construct lagged fire features; compare CAMS at compatible temporal resolution; report data availability at 24/48/72-hour horizons. Preserve temporal train/test boundaries and forecast-time feature availability.
+
+Sources: the linked team Drive collection and current Project Proposal. Files were downloaded unchanged. The source audit is background documentation; numerical tables here are computed from the downloaded files.
+</pre><figure><img src="results/01_station_inventory.png"><figcaption>01_station_inventory</figcaption></figure><figure><img src="results/02_paqi_coverage.png"><figcaption>02_paqi_coverage</figcaption></figure><figure><img src="results/03_paqi_active_sites.png"><figcaption>03_paqi_active_sites</figcaption></figure><figure><img src="results/04_pm25_distribution.png"><figcaption>04_pm25_distribution</figcaption></figure><figure><img src="results/05_regional_daily.png"><figcaption>05_regional_daily</figcaption></figure><figure><img src="results/06_local_daily_cycle.png"><figcaption>06_local_daily_cycle</figcaption></figure><figure><img src="results/07_fires_monthly.png"><figcaption>07_fires_monthly</figcaption></figure><figure><img src="results/08_fires_map.png"><figcaption>08_fires_map</figcaption></figure>

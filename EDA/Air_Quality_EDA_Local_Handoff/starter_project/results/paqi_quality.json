@@ -1,0 +1,10 @@
+{
+  "rows": 1219053,
+  "sites": 210,
+  "duplicate_site_times": 0,
+  "null_pm25": 0,
+  "negative_pm25": 0,
+  "zero_pm25": 798,
+  "over_1000_pm25": 48,
+  "invalid_coordinates": 0
+}

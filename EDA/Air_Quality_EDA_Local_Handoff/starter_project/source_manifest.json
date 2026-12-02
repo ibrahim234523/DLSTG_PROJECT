@@ -1,0 +1,114 @@
+[
+  {
+    "name": "openaq_in_pk_stations.csv",
+    "drive_id": "1H2oM0GrM1xAacAimLAMaGisiywXilhuy",
+    "url": "https://drive.google.com/file/d/1H2oM0GrM1xAacAimLAMaGisiywXilhuy/view",
+    "expected_bytes": 165445,
+    "downloaded_bytes": 165445,
+    "sha256": "3b59eea7f54d30f00bded48796f727810fa182f160820711a3249c6b578d4c3d"
+  },
+  {
+    "name": "paqi_2023_2026.csv",
+    "drive_id": "1Qy2Jbkx2n4ZdM_ammB2Kq06Zw78-ADu9",
+    "url": "https://drive.google.com/file/d/1Qy2Jbkx2n4ZdM_ammB2Kq06Zw78-ADu9/view",
+    "expected_bytes": 77769867,
+    "downloaded_bytes": 77769867,
+    "sha256": "83bf3746d3acc89d5ae58521473620c36c0c97e6609a1fff19c9b855057c4ce3"
+  },
+  {
+    "name": "openaq_in_pk_2023_2026.csv.gz",
+    "drive_id": "1o0PoJor0WtXqHPZs6aHSVUa7A6vkTkPY",
+    "url": "https://drive.google.com/file/d/1o0PoJor0WtXqHPZs6aHSVUa7A6vkTkPY/view",
+    "expected_bytes": 1669698839,
+    "downloaded_bytes": 1669698839,
+    "sha256": "b8571c3c840adf009e0d065642c8c436082f4a3b12e679a9906180bc1ec121b5"
+  },
+  {
+    "name": "era5_station_extra.parquet",
+    "drive_id": "1VjIEErOmls7aj6fqgc0xHngZM-ULsc4T",
+    "url": "https://drive.google.com/file/d/1VjIEErOmls7aj6fqgc0xHngZM-ULsc4T/view",
+    "expected_bytes": 616717276,
+    "downloaded_bytes": 616717276,
+    "sha256": "8dd054e6e6b3174eb89ed39bc2838fe18de9f78aea9bb35086df1c5e4aef8142"
+  },
+  {
+    "name": "era5_station_winds.parquet",
+    "drive_id": "16Ba6JZzXy3Stx70C_UtRrLxJ16BuMn64",
+    "url": "https://drive.google.com/file/d/16Ba6JZzXy3Stx70C_UtRrLxJ16BuMn64/view",
+    "expected_bytes": 592301999,
+    "downloaded_bytes": 592301999,
+    "sha256": "da4b2db9552ad32899d62a777e7a766cfd22e240d38a2656fa6a445c783da1ba"
+  },
+  {
+    "name": "cams_eac4_2025.grib",
+    "drive_id": "1IXElzNQ-0WBriq3Lnla08_Mu9A5gwDGW",
+    "url": "https://drive.google.com/file/d/1IXElzNQ-0WBriq3Lnla08_Mu9A5gwDGW/view",
+    "expected_bytes": 56134080,
+    "downloaded_bytes": 56134080,
+    "sha256": "9d348feb0919f6c546a20a226b25686b7f4e3d04e36d5c1cc4ccfbd45545e267"
+  },
+  {
+    "name": "cams_eac4_2024.grib",
+    "drive_id": "1KqBCHA2cykEmOQHVZu2K2J7ofAt6SoHQ",
+    "url": "https://drive.google.com/file/d/1KqBCHA2cykEmOQHVZu2K2J7ofAt6SoHQ/view",
+    "expected_bytes": 56287872,
+    "downloaded_bytes": 56287872,
+    "sha256": "13b1afdf66dcc0e3e6d4cb36feda3d5e1fec91edaec171974cd3e81d49cb05c4"
+  },
+  {
+    "name": "cams_eac4_2023.grib",
+    "drive_id": "1F9hBgI-3v2pOXnJn-5Ui_o5HF8d5w8nD",
+    "url": "https://drive.google.com/file/d/1F9hBgI-3v2pOXnJn-5Ui_o5HF8d5w8nD/view",
+    "expected_bytes": 56134080,
+    "downloaded_bytes": 56134080,
+    "sha256": "024c726a3893d68db7f1482cff38cee662822614b50af49ca8035b1bc43d6fd4"
+  },
+  {
+    "name": "viirs-snpp_2025_Pakistan.csv",
+    "drive_id": "10O_lBg6de0Tn64eOCfAcaJ4psHs_Z02L",
+    "url": "https://drive.google.com/file/d/10O_lBg6de0Tn64eOCfAcaJ4psHs_Z02L/view",
+    "expected_bytes": 5448650,
+    "downloaded_bytes": 5448650,
+    "sha256": "8b2ec9cef4ebb29fc7c1860fa7ea6e0a6375a13b59e6e4c89e566b32e963af06"
+  },
+  {
+    "name": "viirs-snpp_2025_India.csv",
+    "drive_id": "1ZX1ey-eUlntq-fUlWsYXGKe3skCA0P5j",
+    "url": "https://drive.google.com/file/d/1ZX1ey-eUlntq-fUlWsYXGKe3skCA0P5j/view",
+    "expected_bytes": 50570367,
+    "downloaded_bytes": 50570367,
+    "sha256": "d2d173f93ea906f03e2c1ad29560d57160460698ede5e40fe04d9861f00ea6a4"
+  },
+  {
+    "name": "viirs-snpp_2024_Pakistan.csv",
+    "drive_id": "1gMJp-Ut_bk8dPDGrhhI90z_ionK4Nu3R",
+    "url": "https://drive.google.com/file/d/1gMJp-Ut_bk8dPDGrhhI90z_ionK4Nu3R/view",
+    "expected_bytes": 5205198,
+    "downloaded_bytes": 5205198,
+    "sha256": "598d2dcf9181fcd034a634ddf50945a238c352aac1f7473f36af29616b1a73f3"
+  },
+  {
+    "name": "viirs-snpp_2024_India.csv",
+    "drive_id": "19bFmjGvtxv5TAfHqj22LAnStVqyXOu-q",
+    "url": "https://drive.google.com/file/d/19bFmjGvtxv5TAfHqj22LAnStVqyXOu-q/view",
+    "expected_bytes": 43219694,
+    "downloaded_bytes": 43219694,
+    "sha256": "561c85c5eb63441bae042d6be8b79fd1052be154e3445f355ac5e1fb0451b48f"
+  },
+  {
+    "name": "viirs-snpp_2023_Pakistan.csv",
+    "drive_id": "1gYnpkHmE9VPnLPl3h6y0a5IRrRRab48N",
+    "url": "https://drive.google.com/file/d/1gYnpkHmE9VPnLPl3h6y0a5IRrRRab48N/view",
+    "expected_bytes": 4104596,
+    "downloaded_bytes": 4104596,
+    "sha256": "e1cc95cff4692a1555228d63ee0e35a7fcd9826b81c9bb40189ca5e17b3c9655"
+  },
+  {
+    "name": "viirs-snpp_2023_India.csv",
+    "drive_id": "1nkqVmyprlT8_YSW_YlZ43DpRYluR58cz",
+    "url": "https://drive.google.com/file/d/1nkqVmyprlT8_YSW_YlZ43DpRYluR58cz/view",
+    "expected_bytes": 45363702,
+    "downloaded_bytes": 45363702,
+    "sha256": "ae665975f00b08e4c3f88b8057385f6c499c94283c13357ca607cdd54b89e2e1"
+  }
+]

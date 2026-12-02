@@ -1,0 +1,188 @@
+[
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-001.zip",
+    "member": "aq_datasets/era5/era5_wind_data/era5_wind_2025_2025.zip",
+    "bytes": 1196648158,
+    "crc32": "cb8a3f5e"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-001.zip",
+    "member": "aq_datasets/openaq/openaq_done_locations.txt",
+    "bytes": 9210,
+    "crc32": "eb0a44fa"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-001.zip",
+    "member": "aq_datasets/scripts/extract_era5_stations.py",
+    "bytes": 2347,
+    "crc32": "23808c80"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-001.zip",
+    "member": "aq_datasets/paqi_nasa_data/New Text Document.py",
+    "bytes": 1682,
+    "crc32": "f1779471"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-001.zip",
+    "member": "aq_datasets/firms_data/viirs-snpp_2024_Pakistan.csv",
+    "bytes": 5205198,
+    "crc32": "6cb3217a"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-001.zip",
+    "member": "aq_datasets/paqi_nasa_data/Low-Cost-Sensors-AQ_PAQI_PM25_20161007_thru_20260331.ict",
+    "bytes": 181909140,
+    "crc32": "0fd39d94"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-001.zip",
+    "member": "aq_datasets/era5/era5_station_extra.parquet",
+    "bytes": 616717276,
+    "crc32": "38060070"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-002.zip",
+    "member": "aq_datasets/openaq/openaq_in_pk_2023_2026.csv.gz",
+    "bytes": 1669698839,
+    "crc32": "eaab94b9"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-002.zip",
+    "member": "aq_datasets/scripts/get_openaq_stations.py",
+    "bytes": 2545,
+    "crc32": "e033ccfc"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-002.zip",
+    "member": "aq_datasets/scripts/download_era5_extra.py",
+    "bytes": 1217,
+    "crc32": "b3249ee5"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-002.zip",
+    "member": "aq_datasets/openaq/openaq_in_pk_stations.csv",
+    "bytes": 165445,
+    "crc32": "ff5cb227"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-002.zip",
+    "member": "aq_datasets/cams/cams_eac4_2025.grib",
+    "bytes": 56134080,
+    "crc32": "eba39f8f"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-002.zip",
+    "member": "aq_datasets/firms_data/viirs-snpp_2024_India.csv",
+    "bytes": 43219694,
+    "crc32": "828f7a47"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-003.zip",
+    "member": "aq_datasets/era5/era5_wind_data/era5_wind_2026_2026.zip",
+    "bytes": 1062217911,
+    "crc32": "2db2ac40"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-003.zip",
+    "member": "aq_datasets/scripts/download_cams_pm25.py",
+    "bytes": 1111,
+    "crc32": "9350bec7"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-003.zip",
+    "member": "aq_datasets/scripts/trim_openaq_2023.py",
+    "bytes": 856,
+    "crc32": "e4969172"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-003.zip",
+    "member": "aq_datasets/firms_data/viirs-snpp_2023_Pakistan.csv",
+    "bytes": 4104596,
+    "crc32": "12d39453"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-003.zip",
+    "member": "aq_datasets/cams/cams_eac4_2023.grib",
+    "bytes": 56134080,
+    "crc32": "394fc17f"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-003.zip",
+    "member": "aq_datasets/firms_data/viirs-snpp_2025_India.csv",
+    "bytes": 50570367,
+    "crc32": "05e16c61"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-004.zip",
+    "member": "aq_datasets/era5/era5_wind_data/era5_wind_2024_2024.zip",
+    "bytes": 1201752648,
+    "crc32": "a02c3c7d"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-004.zip",
+    "member": "aq_datasets/scripts/extract_era5_extra.py",
+    "bytes": 3986,
+    "crc32": "4a356db9"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-004.zip",
+    "member": "aq_datasets/audit/dataset_audit.md",
+    "bytes": 17730,
+    "crc32": "1f14459d"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-004.zip",
+    "member": "aq_datasets/firms_data/viirs-snpp_2025_Pakistan.csv",
+    "bytes": 5448650,
+    "crc32": "04e4ebd1"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-004.zip",
+    "member": "aq_datasets/paqi_nasa_data/paqi_2023_2026.csv",
+    "bytes": 77769867,
+    "crc32": "0ddcb94a"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-004.zip",
+    "member": "aq_datasets/firms_data/viirs-snpp_2023_India.csv",
+    "bytes": 45363702,
+    "crc32": "35fdecb1"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-005.zip",
+    "member": "aq_datasets/era5/era5_wind_data/era5_wind_2023_2023.zip",
+    "bytes": 1194059220,
+    "crc32": "c9acb060"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-005.zip",
+    "member": "aq_datasets/scripts/download_era5_wind.py",
+    "bytes": 1158,
+    "crc32": "c30f745d"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-005.zip",
+    "member": "aq_datasets/scripts/download_openaq_s3.py",
+    "bytes": 2704,
+    "crc32": "b3b6828c"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-005.zip",
+    "member": "aq_datasets/cams/cams_eac4_2024.grib",
+    "bytes": 56287872,
+    "crc32": "046a2788"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-005.zip",
+    "member": "aq_datasets/paqi_nasa_data/paqi_all_data.csv",
+    "bytes": 87659286,
+    "crc32": "579f4a1e"
+  },
+  {
+    "archive": "/Users/burhanahmadkhan/Downloads/aq_datasets-20261201T055609Z-1-005.zip",
+    "member": "aq_datasets/era5/era5_station_winds.parquet",
+    "bytes": 592301999,
+    "crc32": "49c848bf"
+  }
+]

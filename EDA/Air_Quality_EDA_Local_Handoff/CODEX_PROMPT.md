@@ -1,0 +1,13 @@
+Please carry out the air-quality EDA project in this repository using this handoff package and the original data I supplied.
+
+Start by reading START_HERE.md, EDA_PLAN.md and proposal/Project_Proposal.md. Inspect the existing repository instructions and available data. Locate any ZIPs and folders I supplied, inventory their contents and extract to an appropriate raw-data directory while preserving the originals. Organize the repository as you judge appropriate. Reuse, refactor or replace the starter code after reviewing it; do not assume the current notebook outputs or exploratory choices are final.
+
+Execute the complete EDA plan locally. This includes data inventory and lineage, full-data quality and coverage checks, source overlap reconciliation, station/time harmonization, source-specific EDA, integrated PM2.5/weather/fire/CAMS analysis, temporal/spatial/provider/monitor/severity/wind groupings, station relationships and forecast-window feasibility. Align it with the proposal's 24/48/72-hour, spike, wind-regime and cross-border experiments.
+
+Produce clean executed notebooks, a presentation-ready HTML report and concise Markdown findings, exported figures and numerical tables, reusable scripts, processed data and a reproducibility record. Use explanatory Markdown and interpretations throughout, with a question → evidence → interpretation → project implication structure. Every result must come from an actual local run. Clearly distinguish full-data statistics from display samples, descriptive association from causation, and established findings from choices still needing scientific justification.
+
+Proceed autonomously with ordinary repository organization, dependency setup, non-destructive data processing, debugging and execution. Do not stop after writing a plan or a template. Continue until the deliverables are executed and reviewed or an actual missing input blocks dependent work. If blocked, finish independent work and report the exact missing file/field and its consequences. Prefer the data I supplied over downloading duplicate copies. Do not train forecasting models unless needed for an explicitly labelled simple descriptive baseline; this task is EDA and model-readiness assessment.
+
+Do not blindly merge PAQI and OpenAQ, pool different pollutants/units, impute before measuring missingness, cap extremes without sensitivity analysis, or use future reanalysis as though it were available at forecast origin. Validate source quality flags and precipitation semantics before making stronger claims.
+
+At completion, give me the main findings, the defensible station/period options, material limitations, links to final notebooks/report and the exact command to reproduce everything. See EDA_PLAN.md for acceptance criteria.
