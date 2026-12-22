@@ -1,0 +1,7 @@
+split,population,n,mean,median,threshold,percent_at_or_above_threshold
+Training,Observed station-hours,359054,41.297382,34.0,81.0,10.068401967392091
+Training,Eligible targets,345006,41.398514,34.0,81.0,10.08185364892205
+Validation,Observed station-hours,61947,93.666794,71.0,81.0,44.24588761360518
+Validation,Eligible targets,57837,94.43066,71.0,81.0,44.51821498348808
+Testing,Observed station-hours,85980,148.44264,134.0,81.0,75.21981856245638
+Testing,Eligible targets,81391,146.90642,133.0,81.0,74.87928640758807

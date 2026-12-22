@@ -1,0 +1,11 @@
+model,mae,rmse
+Separate graph,43.8644,65.7925
+Masked gated graph,43.8666,65.7859
+Gated graph,43.8672,65.7818
+Pooled graph,43.8753,65.7980
+Calibrated persistence,44.0422,66.1866
+Persistence,44.0566,66.1164
+Matched tree + India,62.3294,84.3835
+Full tree + India,63.0639,85.3701
+Matched tree − India,63.3842,85.5580
+Full tree − India,64.0466,86.3948
